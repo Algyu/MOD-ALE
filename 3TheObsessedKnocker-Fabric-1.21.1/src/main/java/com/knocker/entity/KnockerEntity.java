@@ -92,6 +92,7 @@ public class KnockerEntity extends PathfinderMob {
     private int tickx = 0;            // contador "tickx" de Bedrock (despawn a 1111 ticks de furia acumulada)
     private int haastx = 0;           // ticks sin ser mirado (pathx a 3000)
     private int hitcd = 0;
+    private int attackCd = 0;
     private Integer giftcd = null;    // puede no existir, igual que el score de Bedrock
     private int sneakTicks = 0;
     private int stayTicks = 0;
@@ -155,10 +156,6 @@ public class KnockerEntity extends PathfinderMob {
             return gate.getAsBoolean() && super.canContinueToUse();
         }
 
-        @Override
-        protected double getAttackReachSqr(LivingEntity target) {
-            return super.getAttackReachSqr(target) * reach * reach;
-        }
     }
 
     /** random_stroll solo en los modos que lo tienen en Bedrock (stalker, speels, loot). */
@@ -401,6 +398,16 @@ public class KnockerEntity extends PathfinderMob {
         }
 
         if (sneakTicks > 0 && --sneakTicks == 0) setSneaking(false);
+
+        // reach_multiplier 2.5 de Bedrock: ataca desde mas lejos que el cuerpo a cuerpo normal
+        if (attackCd > 0) attackCd--;
+        LivingEntity tgt = getTarget();
+        if (tgt != null && tgt.isAlive() && attackCd <= 0
+                && (mode == Mode.RUSH || mode == Mode.PSY) && distanceTo(tgt) <= 3.0F && hasLineOfSight(tgt)) {
+            swing(InteractionHand.MAIN_HAND);
+            doHurtTarget(tgt);
+            attackCd = 20;
+        }
 
         switch (mode) {
             case STALKER -> {
