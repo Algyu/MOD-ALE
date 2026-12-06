@@ -1,0 +1,2174 @@
+{
+ "lines": {
+  "leave": [
+   {
+    "idx": 48,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       -999999,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Pensé que podrías tener hambre."
+   },
+   {
+    "idx": 49,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No le des importancia."
+   },
+   {
+    "idx": 58,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       0,
+       0
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Te dejé algo."
+   },
+   {
+    "idx": 59,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Sé lo que necesitas."
+   },
+   {
+    "idx": 60,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No digas que nunca te di nada."
+   },
+   {
+    "idx": 61,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Pensé en ti."
+   },
+   {
+    "idx": 62,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [],
+     "scores": {
+      "gift": [
+       1,
+       3
+      ],
+      "giftcd": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Toma esto."
+   },
+   {
+    "idx": 67,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "silent",
+      "chatstage"
+     ],
+     "scores": {
+      "window": [
+       1,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Te estuve observando."
+   },
+   {
+    "idx": 68,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "silent",
+      "chatstage"
+     ],
+     "scores": {
+      "window": [
+       1,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Extrañaba este lugar."
+   },
+   {
+    "idx": 69,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "silent",
+      "chatstage"
+     ],
+     "scores": {
+      "window": [
+       1,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No puedo apartarme."
+   }
+  ],
+  "switchx": [
+   {
+    "idx": 1,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat1"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Toc, toc..."
+   },
+   {
+    "idx": 2,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat1"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Sé que estás ahí."
+   }
+  ],
+  "thief": [
+   {
+    "idx": 1,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Solo necesitaba verte."
+   },
+   {
+    "idx": 2,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Entré solo. Espero que no te moleste."
+   },
+   {
+    "idx": 3,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Estaba esperando a que volvieras."
+   },
+   {
+    "idx": 4,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No puedo apartarme. Lo intenté."
+   },
+   {
+    "idx": 5,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Nunca respondes cuando toco."
+   },
+   {
+    "idx": 6,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Toqué. No respondiste. Otra vez."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Toqué. No respondiste. Otra vez."
+   },
+   {
+    "idx": 8,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Siempre tardas tanto en llegar a casa."
+   },
+   {
+    "idx": 9,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No te enojes. Solo te extrañaba."
+   },
+   {
+    "idx": 10,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No me hagas caso."
+   },
+   {
+    "idx": 11,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No tocaré nada importante."
+   },
+   {
+    "idx": 12,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Arreglé un poco mientras no estabas."
+   },
+   {
+    "idx": 13,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Ordené. Por favor."
+   },
+   {
+    "idx": 14,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Conozco cada rincón de este lugar."
+   },
+   {
+    "idx": 15,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Sé dónde guardas eso."
+   },
+   {
+    "idx": 16,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Ahora conozco este lugar mejor que tú."
+   },
+   {
+    "idx": 17,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Aquí está vacío sin ti."
+   },
+   {
+    "idx": 18,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Todo aquí huele a ti."
+   },
+   {
+    "idx": 19,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Ya había estado aquí. Nunca lo notaste."
+   },
+   {
+    "idx": 20,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Ya había estado aquí. Nunca lo notaste."
+   },
+   {
+    "idx": 21,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Aquí huele a ti. No me incomoda en absoluto."
+   },
+   {
+    "idx": 22,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Siempre volveré aquí. Lo sabes."
+   },
+   {
+    "idx": 23,
+    "self": {
+     "tags": [
+      "b_stranger"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "De verdad deberías cerrar la puerta con llave."
+   },
+   {
+    "idx": 24,
+    "self": {
+     "tags": [
+      "b_watched"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Deberías esconder mejor la llave."
+   },
+   {
+    "idx": 25,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Me iré antes de que lo notes. Probablemente."
+   },
+   {
+    "idx": 26,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat2"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Solo necesitaba estar en un lugar que me recordara a ti."
+   }
+  ],
+  "rush": [
+   {
+    "idx": 6,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Tenías que complicarlo todo."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Tenías que complicarlo todo."
+   },
+   {
+    "idx": 8,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Está bien. Lo haremos a tu manera."
+   },
+   {
+    "idx": 9,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No huyas de mí."
+   },
+   {
+    "idx": 10,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Te di todas las oportunidades."
+   },
+   {
+    "idx": 11,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Podrías haberme dejado entrar."
+   },
+   {
+    "idx": 12,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Podrías haberme dejado entrar."
+   },
+   {
+    "idx": 13,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "yell"
+     ],
+     "scores": {
+      "dash": [
+       7,
+       7
+      ],
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No quería esto."
+   },
+   {
+    "idx": 17,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Me hiciste daño. Después de todo."
+   },
+   {
+    "idx": 18,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Me hiciste daño. Después de todo."
+   },
+   {
+    "idx": 19,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Solo quería estar cerca de ti."
+   },
+   {
+    "idx": 20,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Te arrepentirás de haberme rechazado."
+   },
+   {
+    "idx": 21,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Te arrepentirás de haberme rechazado."
+   },
+   {
+    "idx": 22,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Eso... de verdad dolió."
+   },
+   {
+    "idx": 23,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Después de todo lo que hice por ti."
+   },
+   {
+    "idx": 24,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Eres mía."
+   },
+   {
+    "idx": 25,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat7"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Eres mío."
+   },
+   {
+    "idx": 27,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat7b"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Confié en ti."
+   },
+   {
+    "idx": 28,
+    "self": {
+     "tags": [
+      "b_familiar"
+     ],
+     "notTags": [
+      "chat7b"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "¿Significó algo para ti?"
+   },
+   {
+    "idx": 29,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat7b"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No tienes derecho a tratarme así."
+   },
+   {
+    "idx": 30,
+    "self": {
+     "tags": [
+      "b_obsessed"
+     ],
+     "notTags": [
+      "chat7b"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Después de todo. Después de TODO esto."
+   }
+  ],
+  "pyro": [
+   {
+    "idx": 4,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Si yo no puedo tenerlo, tú tampoco."
+   },
+   {
+    "idx": 5,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Cenizas. Así es mucho más limpio."
+   },
+   {
+    "idx": 6,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Mira cómo arde. Igual que yo."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Deberías haberme dejado entrar."
+   },
+   {
+    "idx": 8,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Esto es lo que hiciste."
+   },
+   {
+    "idx": 9,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Esto es lo que hiciste."
+   },
+   {
+    "idx": 10,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat3"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Hermoso, ¿verdad?"
+   }
+  ],
+  "speels": [
+   {
+    "idx": 2,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Je."
+   },
+   {
+    "idx": 3,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Eres graciosa cuando entras en pánico."
+   },
+   {
+    "idx": 4,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Eres gracioso cuando entras en pánico."
+   },
+   {
+    "idx": 5,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "¿Lo sentiste? Alguien te observa."
+   },
+   {
+    "idx": 6,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "¿Lo sentiste? Alguien te observa."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "shut"
+     ],
+     "scores": {
+      "lol": [
+       8,
+       8
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Corre. Es más divertido."
+   }
+  ],
+  "minecraft:transport_items.start_take_succeed": [
+   {
+    "idx": 10,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Qué cosas tan bonitas guardas..."
+   },
+   {
+    "idx": 11,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Me llevaré algo para recordarte."
+   },
+   {
+    "idx": 12,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No lo notarás."
+   },
+   {
+    "idx": 13,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Una parte de ti. Solo para mí."
+   },
+   {
+    "idx": 14,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Guardas los secretos más interesantes."
+   },
+   {
+    "idx": 15,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat4"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Sabía que escondías algo."
+   }
+  ],
+  "minecraft:transport_items.start_place_succeed": [
+   {
+    "idx": 3,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Volveré. Siempre vuelvo."
+   },
+   {
+    "idx": 4,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Duerme tranquila."
+   },
+   {
+    "idx": 5,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No cambies nada. Así me gusta."
+   },
+   {
+    "idx": 6,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [
+      "k_gender_male"
+     ],
+     "scores": {}
+    },
+    "text": "Ni siquiera notaste que estaba aquí."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [
+      "k_gender_male"
+     ],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Ni siquiera notaste que estaba aquí."
+   },
+   {
+    "idx": 8,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Un recuerdo."
+   },
+   {
+    "idx": 9,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat5"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Siempre necesité solo una cosa."
+   }
+  ],
+  "minecraft:transport_items.stop_interaction": [
+   {
+    "idx": 2,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       1,
+       1
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Conozco tu rutina mejor que tú."
+   },
+   {
+    "idx": 3,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       2,
+       2
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Esperaré a que vuelvas."
+   },
+   {
+    "idx": 4,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       3,
+       3
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "De verdad deberías cerrar la puerta con llave."
+   },
+   {
+    "idx": 5,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       4,
+       4
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "La noche es mejor. Más tranquila. Solo nosotros."
+   },
+   {
+    "idx": 6,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       5,
+       5
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "No querría estar en ningún otro lugar."
+   },
+   {
+    "idx": 7,
+    "self": {
+     "tags": [],
+     "notTags": [
+      "chat6"
+     ],
+     "scores": {
+      "praat": [
+       6,
+       6
+      ]
+     }
+    },
+    "player": {
+     "tags": [],
+     "notTags": [],
+     "scores": {}
+    },
+    "text": "Podría observarte para siempre."
+   }
+  ]
+ },
+ "rolls": {
+  "hit": {
+   "hit": [
+    1,
+    13
+   ]
+  },
+  "leave": {
+   "window": [
+    1,
+    8
+   ],
+   "sneaker": [
+    1,
+    6
+   ],
+   "munt": [
+    1,
+    2
+   ],
+   "psy": [
+    1,
+    66
+   ]
+  },
+  "burn": {
+   "sneaker": [
+    1,
+    6
+   ]
+  },
+  "stealx": {
+   "dief": [
+    1,
+    6
+   ]
+  },
+  "rush": {
+   "dash": [
+    1,
+    8
+   ]
+  },
+  "speels": {
+   "lol": [
+    1,
+    13
+   ]
+  },
+  "tick": {
+   "tick": [
+    1,
+    111
+   ],
+   "kan": [
+    1,
+    1111
+   ]
+  },
+  "pathx": {
+   "spelen": [
+    1,
+    5
+   ]
+  },
+  "pathxx": {
+   "spelen": [
+    1,
+    13
+   ]
+  }
+ }
+}

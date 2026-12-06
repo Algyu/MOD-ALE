@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "knocker",
+  "version": "${version}",
+  "name": "The Obsessed Knocker",
+  "description": "Port a Java Edition del addon de Bedrock \"The Obsessed Knocker\" (creado por @BabyTelloly y @dontkarton; traduccion al espanol por Sr_Creeper201).",
+  "authors": [
+    "BabyTelloly (original Bedrock)",
+    "dontkarton (original Bedrock)",
+    "Sr_Creeper201 (traduccion ES)"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/knocker/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.knocker.KnockerMod" ],
+    "client": [ "com.knocker.client.KnockerClient" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

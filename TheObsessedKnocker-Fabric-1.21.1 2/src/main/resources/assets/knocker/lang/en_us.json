@@ -1,0 +1,11 @@
+{
+ "entity.knocker.knocker": "The Knocker",
+ "entity.knocker.knockerx": "knocker",
+ "entity.knocker.knockerd": "knocker",
+ "entity.knocker.knockerh": "knocker",
+ "item.knocker.knocker_spawn_egg": "Huevo generador de Knocker",
+ "item.knocker.whisper": "The Whisper",
+ "item.knocker.whisper.desc": "Right-click to talk",
+ "itemGroup.knocker": "The Obsessed Knocker",
+ "knocker.menu.title": "The Whisper"
+}
